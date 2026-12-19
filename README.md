@@ -64,7 +64,7 @@ et la pr√©cision reste modeste sur Covid19-XRAYS et Iris Flowers. L'outil est p√
 ## Installation
 
 ```bash
-git clone https://github.com/<votre-pseudo>/<nom-du-depot>.git
+git clone https://github.com/Perspectivetech-Team/classification-images-cnn-transfer-learning.git
 cd <nom-du-depot>
 python -m pip install -r requirements.txt
 ```
