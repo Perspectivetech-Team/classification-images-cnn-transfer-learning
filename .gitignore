@@ -1,0 +1,15 @@
+# Données et fichiers volumineux (régénérables, voir README)
+data/
+features_sauvegardees/
+modeles_sauvegardes/
+*.pkl
+*.npy
+*.pth
+*.mp4
+
+# Fichiers temporaires
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+anaconda_projects/
+.DS_Store
