@@ -82,7 +82,8 @@ data/
 └── Wildfire/        (fire, nofire)                                 1834 images
 ```
 
-<!-- À compléter : source et licence de chaque jeu de données -->
+Les jeux de données ont été fournis par l'enseignant dans le cadre du cours et ne sont pas
+redistribués dans ce dépôt. Les sources d'origine ne sont pas précisées ici.
 
 ## Utilisation
 
